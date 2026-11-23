@@ -1,6 +1,6 @@
 # T5D Website
 
-**Tec5uport Dimension (T5D)** — Omnichain Intelligent Support Layer.
+**Tec5uport Dimension (T5D)** — Intelligent Support Infrastructure.
 
 > One Platform. Infinite Support.
 

@@ -3,9 +3,10 @@
 ## Brand Identity
 
 Project: Tec5uport Dimension (T5D)  
-Classification: Omnichain Intelligent Support Layer  
+Classification: Intelligent Support Infrastructure  
 Motto: One Platform. Infinite Support.  
-Core tagline: The World's First Omnichain Intelligent Support Layer
+Core tagline: Intelligent Support Infrastructure (locked 2026-11-22; replaces "The World's First Omnichain Intelligent Support Layer")  
+Descriptor (optional): Base first, built for omnichain.
 
 ## Symbol
 
